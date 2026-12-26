@@ -1,0 +1,13 @@
+q,question,result,method,pandas_vs_sql
+Q1,Delivered orders after cleaning,"316,981",Dedup on order_id after normalising; drop tests.,match
+Q2,"Net GMV (INR) by city since launch, ranked","Bengaluru 32,123,771.74; Mumbai 29,164,027.49; Gurugram 17,017,372.66; Hyderabad 16,815,852.52",Refunds assigned to the original order.,match
+Q3,Night share of orders (%),16.89,Delivered orders since launch.,match
+Q4,"AOV day, night (INR)",Day 575.30; Night 475.08,Mean GMV.,match
+Q5,"On-time % day, night",Day 66.58; Night 80.31,delivered_minutes <= promised_minutes.,match
+Q6,"Contribution margin per order day, night (INR)",Day 97.17; Night -21.52,"Night includes INR 2,300 per store-night (16 x 56).",match
+Q7,"Night margin per order by city, worst first (INR)",Hyderabad -52.14; Gurugram -50.65; Mumbai -9.41; Bengaluru -1.77,Store cost by city from the store-night grid.,match
+Q8,Night repeat rate (%),85.72,Customers with 2+ night orders / 1+.,match
+Q9,"Refund rate % day, night",Day 1.81; Night 2.72,Refunded GMV / GMV.,match
+Q10,Duplicate rows removed,"3,702",Raw rows minus distinct order_id.,match
+Q11,Raw rows stamped in UTC,"102,224",source_system = legacy_pos (Z suffix).,match
+Q12,"Night orders per assigned user: control, free delivery; lift %",control 0.6501; free delivery 0.7467; lift 14.85%,"All assigned users, zeros included.",match

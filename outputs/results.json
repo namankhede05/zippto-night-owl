@@ -1,0 +1,15 @@
+{
+ "night_orders": 29343,
+ "night_cm": -21.521774515216574,
+ "day_cm": 97.17427785265578,
+ "night_var": 48.70962650035784,
+ "zero_store_nights": 0,
+ "grid": 896,
+ "orders_per_store_night": 32.74888392857143,
+ "breakeven": 47.21859240663862,
+ "cm_refund_margin": -24.363325195106157,
+ "cm_refund_full": -34.43791396926013,
+ "lift": 14.854997818945147,
+ "srm_p": 0.33887923920748797,
+ "total_night_loss": -631513.4295999999
+}
