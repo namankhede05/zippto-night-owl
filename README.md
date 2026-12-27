@@ -1,3 +1,23 @@
+# Zippto Night Owl Intelligence
+
+An interactive business intelligence dashboard analyzing late-night delivery performance, profitability, customer retention, and free-delivery experiment outcomes.
+
+## Live Dashboard
+[Open Zippto Night Owl Intelligence](https://zippto-night-owl-68afvnehkokeauu4txzpak.streamlit.app/)
+
+## GitHub Repository
+https://github.com/namankhede05/zippto-night-owl
+
+## Key Analysis
+- Night vs Day performance
+- City-wise net GMV
+- Contribution margin and unit economics
+- Customer retention
+- Free-delivery randomized experiment
+- Data quality and methodology
+
+## Technology Stack
+Python | Pandas | Streamlit | Plotly | SQL | GitHub
 # Zippto Night Owl
 Analysis of night delivery: data quality, unit economics, 12 business questions, experiment, dashboard, CFO memo.
 
